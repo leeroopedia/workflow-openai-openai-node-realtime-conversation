@@ -1,0 +1,35 @@
+# Default configuration for OpenAI Realtime Conversation
+# See: https://platform.openai.com/docs/guides/realtime
+
+# Model selection
+model: "gpt-4o-realtime-preview"
+
+# Session settings
+session:
+  # Output modalities: ["text"], ["audio"], or ["text", "audio"]
+  modalities:
+    - "text"
+
+  # System instructions for the model
+  instructions: "You are a helpful, concise assistant."
+
+  # Voice for audio output
+  # Options: alloy, ash, coral, echo, fable, onyx, nova, shimmer, sage, ballad, verse
+  voice: "alloy"
+
+  # Audio formats: pcm16, g711_ulaw, g711_alaw
+  input_audio_format: "pcm16"
+  output_audio_format: "pcm16"
+
+  # Sampling temperature (0.6 - 1.2)
+  temperature: 0.8
+
+  # Turn detection settings (null to disable)
+  # turn_detection:
+  #   type: "server_vad"
+  #   threshold: 0.5
+  #   prefix_padding_ms: 300
+  #   silence_duration_ms: 500
+
+  # Tools for function calling (empty list = no tools)
+  tools: []
